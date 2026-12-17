@@ -1,6 +1,5 @@
 if has('termguicolors')
    set termguicolors
-   colorscheme catppuccin
 endif
 syntax on
 set noswapfile
