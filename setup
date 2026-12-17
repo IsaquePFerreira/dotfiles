@@ -5,7 +5,6 @@
 #
 
 dotfiles_dir="$PWD"
-default_wallpaper="$HOME/Pictures/wallpapers/morena.jpg"
 
 create_symlink() { 
     if ! test $# -eq 2; then
@@ -35,18 +34,9 @@ create_symlink() {
 }
 
 paths="
-    .bash_aliases
+    .bash_options
     .tmux.conf
-    .vimrc
-    .config/bspwm
-    .config/dunst
-    .config/i3
     .config/nvim
-    .config/picom
-    .config/polybar
-    .config/sakura
-    .config/sway
-    .config/waybar
 "
 echo Create symlinks...
 for path_ in $paths; do
@@ -57,14 +47,9 @@ echo Update system...
 sudo apt --quiet --quiet update && sudo apt upgrade --quiet --quiet -y
 
 echo Install extra packages...
-sudo apt install --quiet --quiet -y libxrandr-dev suckless-tools tree feh docker.io vim tmux python3-venv
+sudo apt install --quiet --quiet -y neovim tree feh podman tmux python3-venv
 
 echo Remove orphaned packages and clear cache
 sudo apt autoremove && sudo apt autoclean && sudo apt clean
-
-if [[ "$DESKTOP_SESSION" = "bspwm" ]]; then
-    echo BSPWM environment detected!
-    feh --bg-scale $default_wallpaper
-fi
 
 echo Finish!
