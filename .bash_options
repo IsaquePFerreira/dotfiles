@@ -9,7 +9,6 @@ fi
 
 # Define some env vars
 export TERM="xterm-256color"
-export TERMCMD="sakura"
 export SHELL="/bin/bash"
 export EDITOR="vim"
 export PAGER="less"
@@ -27,11 +26,11 @@ alias wget="wget -c"
 alias ips="ip -c -br a"
 alias t="tree -L 2 -a"
 alias cls="clear"
-alias g="git"
 alias vi="nvim"
 
 # Ignore case in BASH completion
 bind "set completion-ignore-case on"
+
 # Enable some BASH options
 shopt -s autocd
 shopt -s expand_aliases
