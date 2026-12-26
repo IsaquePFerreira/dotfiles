@@ -1,5 +1,5 @@
 # dotfiles
 
-These are my configuration files and scripts that I use in my setup.
+These are my dotfiles and scripts that I use in my setup.
 
-Use them at your own risk. 
+**Use them at your own risk**. 
